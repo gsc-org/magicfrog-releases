@@ -29,3 +29,7 @@ A self-hosted enterprise agent platform: digital employees run your reports, rec
 自助轨免费自部署（自带模型账号或 API key，费用与限额由供应商定）；企业级 FDE 交付服务按项目询价。
 
 The self-hosted track is free (bring your own model account or API key — provider fees and limits apply). Enterprise FDE delivery is priced per project.
+
+## 许可证 / License
+
+本仓项目材料采用 **MITNC-1.0（MIT + NO CLAUDE，`LicenseRef-MITNC-1.0`）** 授权，见 [LICENSE](./LICENSE)。MITNC-1.0 允许非 Excluded Party（非 Anthropic/Claude 相关实体）自由使用、修改、再分发与商业使用，为 source-available 许可（非 OSI 开源）。第三方组件保留各自原许可；上文企业 FDE 交付属于商业服务范畴，与 MITNC-1.0 许可条款互不冲突。
